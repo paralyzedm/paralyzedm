@@ -4,7 +4,7 @@
 
 # ０３：１７
 
-<img src="https://raw.githubusercontent.com/paralyzedm/paralyzedm/main/eye.gif" width="100%" alt="A blinking ASCII eye">
+<img src="https://raw.githubusercontent.com/paralyzedm/paralyzedm/main/gaze.gif" width="100%" alt="A blinking ASCII eye looking from side to side">
 
 `you_were_seen.md`
 
